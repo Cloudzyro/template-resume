@@ -18,9 +18,9 @@ Light slop: a well set sheet with good type and a real print layout, plus a hand
 
 ## Direction
 
-- Product: the resume of Nadia Rhee, a senior product manager in Chicago, read by hiring managers on screen and on paper
+- Product: the CV of Rosie Thackeray, a senior product manager in Manchester, read by hiring managers on screen and on A4 paper
 - Character: composed, factual, quietly sure
-- World: a CV on good letter stock on a hiring manager's desk, black ink and one teal pen
+- World: a CV on good A4 stock on a hiring manager's desk, black ink and one teal pen
 - Moments: the experience section, where outcomes carry the page; the sheet itself on the desk
 - Signature: dates hanging in a teal left margin, like a ledger the eye runs down, on screen and in print
 
@@ -36,6 +36,6 @@ Light slop: a well set sheet with good type and a real print layout, plus a hand
 - Visuals: none added
 - Motion: hover lift removed; color change on hover and a small press scale, one ease-out curve
 
-`resume.pdf` was regenerated from the new print styles (one US Letter page).
+`resume.pdf` was regenerated from the new print styles (one A4 page). UK rewrite on 17 December 2026: Rosie Thackeray in Manchester, UK employers, UK phone number, per cent, A4 print, Download CV saved as Rosie-Thackeray-CV.pdf.
 
 screenshot-2: Experience and sidebar section. screenshot-3: Print layout (how the page prints).

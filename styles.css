@@ -427,8 +427,8 @@ section + section {
 
 /* Print: a clean one or two page CV, always light, no screen decoration. */
 @page {
-  size: letter;
-  margin: 0.55in 0.6in;
+  size: A4;
+  margin: 14mm 15mm;
 }
 @media print {
   :root {
